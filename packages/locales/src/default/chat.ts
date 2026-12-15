@@ -1177,7 +1177,7 @@ export default {
   'heteroAgent.executionTarget.useWorkspaceDefault': 'Use workspace default',
   'heteroAgent.executionTarget.topicTag': 'This topic',
   'heteroAgent.executionTarget.switchTopic.content':
-    'This topic has been running on {{name}}, where its working directory and agent session are kept. After switching, its next turn starts a fresh session in the new environment. New topics will use this choice too.',
+    "This topic has been running on {{name}}, where its working directory and agent session are kept. After switching, the previous context is restored when you send the first message in the new environment, but the restore is lossy. The agent's context still refers to paths on {{name}}, so tell it the device and working directory have changed. New topics will use this choice too.",
   'heteroAgent.executionTarget.switchTopic.ok': 'Switch',
   'heteroAgent.executionTarget.switchTopic.title': 'Move this topic to another environment?',
   'heteroAgent.executionTarget.unknownDevice': 'Unknown device',
@@ -2678,6 +2678,7 @@ export default {
   'taskDetail.status.completed': 'Completed',
   'taskDetail.status.failed': 'Failed',
   'taskDetail.status.paused': 'Pending review',
+  'taskDetail.status.pausedScheduled': 'Paused',
   'taskDetail.status.running': 'In progress',
   'taskDetail.status.scheduled': 'Scheduled',
   'taskDetail.statusCascade.applyFailed': 'Could not update the task status. Try again.',
@@ -3841,8 +3842,8 @@ export default {
   'taskList.scheduled.state.awaitingHuman': 'Waiting for your reply',
   'taskList.scheduled.state.awaitingHuman.hint':
     'Runs are skipped until you answer the question on this task',
-  'taskList.scheduled.state.awaitingReview': 'Pending review',
   'taskList.scheduled.state.awaitingReview.hint': 'Open the task to review its latest result',
+  'taskList.scheduled.state.paused': 'Paused',
   'taskList.scheduled.state.nextRunUnknown': 'Schedule can’t be read',
   'taskList.scheduled.state.overrun': 'Running for {{duration}}, not finished',
   'taskList.scheduled.state.overrun.hint': 'Later runs are skipped until this run ends',
